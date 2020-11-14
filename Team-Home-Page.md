@@ -1,6 +1,6 @@
 **Team Awesome Meeting Cadence**
 * Weekdays: Anytime after 2pm; Jen after 5pm 
-* Weekends: Saturdays after class; no later than 8 or 9pm 
+* Weekends: Saturdays after class; no later than 8 or 9pm; Matt not available on Sundays
 
 
 
